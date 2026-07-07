@@ -1,0 +1,16 @@
+# Dataset and preprocessed blocks
+dataset/
+processed_data/
+processed_blocks/
+*.bin
+*.label
+*.npz
+
+# Model weights
+checkpoints/
+*.pth
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
